@@ -1,15 +1,23 @@
-# Projeto Com Vite 3.0
-
-
-- **Autenticação Segura**: Login e registro de usuários com Firebase Authentication
+# 🚀 ProjectVite
 
 
 
+Aplicação web com autenticação de usuários utilizando Firebase.
 
+## 🔥 Funcionalidades
+- Login
+- Cadastro
+- Logout
+- Persistência de sessão
 
-## 👨‍💻 Autor
+## 🛠️ Tecnologias
+- React
+- Vite
+- Firebase
 
-**Guilherme Pedroso**
+👤 Usuários de Teste
+email: gui@gmail.com
+senha: 12345678
 
-
-
+##AUTOR 
+Guilherme Pedroso
