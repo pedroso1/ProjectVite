@@ -19,5 +19,10 @@ Aplicação web com autenticação de usuários utilizando Firebase.
 email: gui@gmail.com
 senha: 12345678
 
-##AUTOR 
+AUTOR:
 Guilherme Pedroso
+
+## ▶️ Como rodar
+```bash
+npm install
+npm run dev
